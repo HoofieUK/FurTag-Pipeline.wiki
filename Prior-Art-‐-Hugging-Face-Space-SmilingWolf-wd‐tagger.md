@@ -1,0 +1,1 @@
+https://huggingface.co/spaces/SmilingWolf/wd-tagger/discussions
